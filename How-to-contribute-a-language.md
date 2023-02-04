@@ -32,7 +32,7 @@ This part can be finished in the Weblate project, see [Weblate Project](#weblate
 
 ### Weblate Project
 
-Ultimate Edition has a localization project on ZiYue Weblate: http://weblate.ziyuesinicization.site/projects/scpcb-ue/
+Ultimate Edition has a localization project on ZiYue Weblate: http://weblate.ziyuesinicization.site/engage/scpcb-ue/
 
 #### Why not Crowdin?
 
