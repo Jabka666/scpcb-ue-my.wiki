@@ -69,9 +69,15 @@ Although this part of localization is also important, the localization can publi
 
 ## Publish
 
+The localization will publish "automatically" when the `local.ini` is 100% proved, but only contains `local.ini`.
+
 When you finish your localization, you should pack your work directory, and send it to [ZiYueCommentary](mailto:ziyuecommentary@gmail.com). You can also DM with ZiYueCommentary through [Discord channel](https://discord.gg/7H3GcGrbhH).
 
 The localizations of Ultimate Edition are all manually published by ZiYueCommentary. After publishing, you should can find your localization in the language selector of the game.
+
+You should make sure every image files' size is below 1MB, and remove all un-neccessary files. 
+
+Players need to download the localization which they need, and the server is in HongKong, so this step may takes a lot of time. If your localization is removed all redundancy things, players will spend less time on this.
 
 ## Perfect translation
 
