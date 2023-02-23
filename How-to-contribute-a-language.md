@@ -71,7 +71,9 @@ Although this part of localization is also important, the localization can publi
 
 The localization will publish "automatically" when the `local.ini` is 100% proved, but only contains `local.ini`.
 
-When you finish your localization, you should pack your work directory, and send it to [ZiYueCommentary](mailto:ziyuecommentary@gmail.com). You can also DM with ZiYueCommentary through [Discord channel](https://discord.gg/7H3GcGrbhH).
+When you finish your localization, you should pack your work directory, and upload it to Google Drive.
+
+After uploading, you can fill out this form to ask for adding language: https://forms.office.com/r/HWB33YpDfT
 
 The localizations of Ultimate Edition are all manually published by ZiYueCommentary. After publishing, you should can find your localization in the language selector of the game.
 
