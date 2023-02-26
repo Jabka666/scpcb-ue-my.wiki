@@ -32,7 +32,7 @@ This part can be finished in the Weblate project, see [Weblate Project](#weblate
 
 ### Weblate Project
 
-Ultimate Edition has a localization project on ZiYue Weblate: http://weblate.ziyuesinicization.site/engage/scpcb-ue/
+Ultimate Edition has a localization project on ZiYue Weblate: https://weblate.ziyuesinicization.site/engage/scpcb-ue/
 
 #### Why not Crowdin?
 
@@ -46,7 +46,7 @@ If your localization uses the same font for different font files, then you can e
 
 This configuration can help you to reduce the size of the localization.
 
-This is a sample of configuration:
+This is a sample of the configuration:
 
 ```ini
 [Default]
@@ -59,7 +59,7 @@ Offset=0
 * `Size` is the size of the texts.
 * `Offset` is the offset when rendering.
 
-     For example, if the text position is `100`, the Offset is `3`, then the text will render at `103`.
+     For example, if the text position is `100`, and the Offset is `3`, then the text will render at `103`.
 
 ## Minor Translation
 
@@ -71,15 +71,15 @@ Although this part of localization is also important, the localization can publi
 
 The localization will publish "automatically" when the `local.ini` is 100% proved, but only contains `local.ini`.
 
-When you finish your localization, you should pack your work directory, and upload it to Google Drive.
+When you finish your localization, you should pack your work directory.
 
-After uploading, you can fill out this form to ask for adding language: https://forms.office.com/r/HWB33YpDfT
+You can join [ZiYue Weblate Discord server](https://discord.gg/YHwu9SvvUw) or [Ultimate Edition Discord server](https://discord.gg/7H3GcGrbhH) to contact with ZiYueCommentary.
 
-The localizations of Ultimate Edition are all manually published by ZiYueCommentary. After publishing, you should can find your localization in the language selector of the game.
+The localizations of Ultimate Edition are all manually published by ZiYueCommentary. After publishing, you can find your localization in the language selector of the game.
 
-You should make sure every image files' size is below 1MB, and remove all un-neccessary files. 
+You should ensure every image file size is below 1MB, and remove all unnecessary files. 
 
-Players need to download the localization which they need, and the server is in HongKong, so this step may takes a lot of time. If your localization is removed all redundancy things, players will spend less time on this.
+Players need to download the localization which they need, and the server is in Hong Kong, so this step may take a lot of time. If your localization is removed all redundancy things, players will spend less time on this.
 
 ## Perfect translation
 
@@ -97,14 +97,14 @@ This table will list files that localization should contain.
 | `Data\fonts.ini` | File | See [Fonts Configuration](#fonts-configuration>). | × |
 | `Data\achievements.ini` | File | Achievement of the game. | × |
 | `Data\SCP-294.ini` | File | Drinks of SCP-294. | × |
-| `Data\subtitles.ini` | File | Subtitles. Can be instead with `SFX`. | × |
+| `Data\subtitles.ini` | File | Subtitles. It can be instead with `SFX`. | × |
 | `Data\loading_screens.ini` | File | Loading screens. | × |
 | `GFX` | Directory | Textures of the game. | × |
-| `SFX` | Directory | Sounds. Can be instead with `Data\subtitles.ini`. | × |
+| `SFX` | Directory | Sounds. It can be instead with `Data\subtitles.ini`. | × |
 
 ## Language List
 
-This is the list of languages that the game currently.
+This is the list of languages that the game currently has.
 
-See [How to contribute a language/Language List](https://wiki.ziyuesinicization.site/index.php?title=How_to_contribute_a_language/Language_List).
+See [Language List of Ultimate Edition](https://wiki.ziyuesinicization.site/index.php?title=Language_List_of_Ultimate_Edition).
 
