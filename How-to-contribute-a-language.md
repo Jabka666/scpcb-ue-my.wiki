@@ -10,7 +10,7 @@ Choose a language, better not a language that already exists.
 
 ### Fonts
 
-Blitz3D TSS (an engine that UE mod is using) will render a non-exist character in font with space. In order to make your translation can display normal, you need to choose some fonts for your translation.
+Blitz3D TSS (an engine that UE mod is using) will render a non-exist character in font with space. In order to make your translation can display normally, you need to choose some fonts for your translation.
 
 The fonts **must** contain the characters that your translation uses, and making every file's size below 2MB is recommended.
 
@@ -33,6 +33,10 @@ This part can be finished in the Weblate project, see [Weblate Project](#weblate
 ### Weblate Project
 
 Ultimate Edition has a localization project on ZiYue Weblate: https://weblate.ziyuesinicization.site/engage/scpcb-ue/
+
+#### Current Progress
+
+[![](https://weblate.ziyuesinicization.site/widgets/scpcb-ue/-/multi-auto.svg)](https://weblate.ziyuesinicization.site/engage/scpcb-ue/)
 
 #### Why not Crowdin?
 
@@ -107,4 +111,3 @@ This table will list files that localization should contain.
 This is the list of languages that the game currently has.
 
 See [Language List of Ultimate Edition](https://wiki.ziyuesinicization.site/index.php?title=Language_List_of_Ultimate_Edition).
-
