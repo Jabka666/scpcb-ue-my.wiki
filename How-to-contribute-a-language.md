@@ -54,9 +54,9 @@ This is a sample of the configuration:
 
 ```ini
 [Default]
-File=Courier New.ttf
-Size=16
-Offset=0
+File = Courier New.ttf
+Size = 16
+Offset = 0
 ```
 
 * `File` is the font's file name.
@@ -97,17 +97,17 @@ This table will list files that localization should contain.
 
 | Path | File or Directory | Description | Require |
 | ---- | ---- | ---- | ---- |
-| `Data\local.ini` | File | See [Major Translation](#major-translation). | √ |
-| `Data\fonts.ini` | File | See [Fonts Configuration](#fonts-configuration>). | × |
-| `Data\achievements.ini` | File | Achievement of the game. | × |
-| `Data\SCP-294.ini` | File | Drinks of SCP-294. | × |
-| `Data\subtitles.ini` | File | Subtitles. It can be instead with `SFX`. | × |
-| `Data\loading_screens.ini` | File | Loading screens. | × |
-| `GFX` | Directory | Textures of the game. | × |
-| `SFX` | Directory | Sounds. It can be instead with `Data\subtitles.ini`. | × |
+| `Data\local.ini` | File | See [Major Translation](#major-translation). | ✔️ |
+| `Data\fonts.ini` | File | See [Fonts Configuration](#fonts-configuration>). | ❌ |
+| `Data\achievements.ini` | File | Achievement of the game. | ❌ |
+| `Data\SCP-294.ini` | File | Drinks of SCP-294. | ❌ |
+| `Data\subtitles.ini` | File | Subtitles. It can be instead with `SFX`. | ❌ |
+| `Data\loading_screens.ini` | File | Loading screens. | ❌ |
+| `GFX` | Directory | Textures of the game. | ❌ |
+| `SFX` | Directory | Sounds. It can be instead with `Data\subtitles.ini`. | ❌ |
 
 ## Language List
 
 This is the list of languages that the game currently has.
 
-See [Language List of Ultimate Edition](https://wiki.ziyuesinicization.site/index.php?title=Language_List_of_Ultimate_Edition).
+See [Language List of Ultimate Edition](https://github.com/Jabka666/scpcb-ue-my/wiki/Language-List-of-Ultimate-Edition).
