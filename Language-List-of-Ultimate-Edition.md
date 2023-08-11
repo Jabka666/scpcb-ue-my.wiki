@@ -8,3 +8,4 @@
 |![](https://upload.wikimedia.org/wikipedia/commons/9/9a/Flag_of_Spain.svg) | Spanish | español | es | SuzukuKnm ("kSuzukuOninuts") | | ❌ | ❌ | ❌ | ❌ | ✔️ | ✔️ |
 |![](https://upload.wikimedia.org/wikipedia/commons/f/fa/Flag_of_the_People%27s_Republic_of_China.svg) | Traditional Chinese | 繁體中文 | zh_Hant | [ZiYueCommentary ("子悦解说")](https://github.com/ZiYueCommentary) | | ❌ | ❌ | ❌ | ❌ | ✔️ | ✔️ |
 |![](https://upload.wikimedia.org/wikipedia/commons/0/05/Flag_of_Brazil.svg) | Portuguese Brazil | Português brasileiro | pt_BR | [arithearius ("Ari The Airfryer")](https://www.twitch.tv/arithearius) | | ❌ | ❌ | ✔️ | ❌ | ✔️ | ✔️ |
+|![](https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Flag_of_France.svg/800px-Flag_of_France.svg.png?20120916041411) | French | français | fr| [EpicDasherFR](https://twitter.com/epicdasherfr) | | ❌ | ❌ | ✔️ | ❌ | ✔️ | ✔️ |
