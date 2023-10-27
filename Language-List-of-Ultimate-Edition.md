@@ -9,4 +9,4 @@
 |![](https://upload.wikimedia.org/wikipedia/commons/f/fa/Flag_of_the_People%27s_Republic_of_China.svg) | Traditional Chinese | 繁體中文 | zh_Hant | [ZiYueCommentary ("子悦解说")](https://github.com/ZiYueCommentary) | | ❌ | ❌ | ❌ | ❌ | ✔️ | ✔️ |
 |![](https://upload.wikimedia.org/wikipedia/commons/0/05/Flag_of_Brazil.svg) | Portuguese Brazil | Português brasileiro | pt_BR | [arielniii ("Ari The Airfryer")](https://www.twitch.tv/arielniii) | | ❌ | ❌ | ✔️ | ❌ | ✔️ | ✔️ |
 |![](https://upload.wikimedia.org/wikipedia/commons/c/c3/Flag_of_France.svg) | French | français | fr | [EpicDasherFR](https://twitter.com/epicdasherfr) | | ❌ | ❌ | ✔️ | ❌ | ✔️ | ✔️ |
-|![](https://upload.wikimedia.org/wikipedia/commons/c/c1/Flag_of_Hungary.svg) | Hungarian | Magyar nyelv | hu | Dávid László ("Nemtommiez") | | ❌ | ❌ | ❌ | ❌ | ✔️ | ✔️ |
+|![](https://upload.wikimedia.org/wikipedia/commons/c/c1/Flag_of_Hungary.svg) | Hungarian | Magyar | hu | Dávid László ("Nemtommiez") | | ❌ | ❌ | ❌ | ❌ | ✔️ | ✔️ |
