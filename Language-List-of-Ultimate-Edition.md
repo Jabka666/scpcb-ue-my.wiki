@@ -10,3 +10,4 @@
 |![](https://upload.wikimedia.org/wikipedia/commons/0/05/Flag_of_Brazil.svg) | Portuguese Brazil | Português brasileiro | pt_BR | [arielniii ("Ari The Airfryer")](https://www.twitch.tv/arielniii) | | ❌ | ❌ | ✔️ | ❌ | ✔️ | ✔️ |
 |![](https://upload.wikimedia.org/wikipedia/commons/c/c3/Flag_of_France.svg) | French | français | fr | [EpicDasherFR](https://twitter.com/epicdasherfr) | | ❌ | ❌ | ✔️ | ❌ | ✔️ | ✔️ |
 |![](https://upload.wikimedia.org/wikipedia/commons/c/c1/Flag_of_Hungary.svg) | Hungarian | Magyar | hu | Dávid László ("Nemtommiez") | | ❌ | ❌ | ❌ | ❌ | ✔️ | ✔️ |
+|![](https://upload.wikimedia.org/wikipedia/commons/1/12/Flag_of_Poland.svg) | Polish | język polski | pl | [DakingVSGRD](https://twitter.com/DakingVSGRD) | [inxanedev "inx"](https://weblate.ziyuesinicization.site/user/inxanedev/) | ❌ | ❌ | ❌ | ❌ | ✔️ | ✔️ |
