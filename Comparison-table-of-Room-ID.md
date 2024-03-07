@@ -4,7 +4,7 @@ This is the comparison table of Room ID between _SCP - Containment Breach_ and _
 
 | Room Value | Vanilla ID | Reborn ID |
 | --- | --- | --- |
-| Archive Room                                                                                      | room1archive                                                                                      | room1\_archive                                                                                    |
+| Archive Room                                                                                      | room1archive                                                                                      | room1_storage                                                                                    |
 | Light Containment Zone Variation of the End Room                                                  |                                                                                                   | room1\_dead\_end\_lcz                                                                             |
 | SCP-005's Containment Chamber                                                                     |                                                                                                   | cont1\_005                                                                                        |
 | SCP-173's Containment Chamber and Intro Office after the breach                                   | start                                                                                             | cont1\_173                                                                                        |
