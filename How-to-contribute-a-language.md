@@ -91,10 +91,10 @@ This table will list files that localization should contain.
 | ---- | ---- | ---- | ---- |
 | `Data\local.ini` | File | See [Major Translation](#major-translation). | ✔️ |
 | `Data\fonts.ini` | File | See [Fonts Configuration](#fonts-configuration). | ❌ |
-| `Data\achievements.ini` | File | Achievement of the game. See [ZiYue Weblate](https://weblate.ziyuesinicization.site/projects/scpcb-ue/achievements-ini/). | ❌ |
-| `Data\SCP-294.ini` | File | Drinks of SCP-294. | ❌ |
-| `Data\subtitles.ini` | File | Subtitles. It can be instead with `SFX`. | ❌ |
-| `Data\loading_screens.ini` | File | Loading screens. | ❌ |
+| `Data\achievements.jsonc` | File | Achievement of the game. See [ZiYue Weblate](https://weblate.ziyuesinicization.site/projects/scpcb-ue/achievements-ini/). | ❌ |
+| `Data\SCP-294.jsonc` | File | Drinks of SCP-294. | ❌ |
+| `Data\subtitles.jsonc` | File | Subtitles. It can be instead with `SFX`. | ❌ |
+| `Data\loading_screens.jsonc` | File | Loading screens. | ❌ |
 | `GFX` | Directory | Textures of the game. | ❌ |
 | `SFX` | Directory | Sounds. It can be instead with `Data\subtitles.json`. | ❌ |
 
