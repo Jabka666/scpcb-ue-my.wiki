@@ -5,7 +5,7 @@
 1. Use [Ultimate-Edition-Team/
 localization-template](https://github.com/Ultimate-Edition-Team/localization-template) as a template to create your localization repository.
 
-1. If you rename your master branch, replace `"master_branch": "main"` with `"master_branch": "YOUR_NEW_MASTER_BRANCH"` in files which in `.github\workflows`.
+1. If you rename your master branch, replace `main` with `YOUR_NEW_MASTER_BRANCH` in files which in `.github\workflows`.
 
 1. To make TransRepo ignore the directory when updating the localization file, name your directory with `.` prefix. For example, `.ignored` and `.github`.
 
@@ -39,7 +39,8 @@ Open the detail of the action and see its response code.
 |:---:|---|
 |200|Succeed.|
 |400|Invalid request.|
-|501|Not `push` or `workflow_dispatch` GitHub action.|
+|403|The branch which actives the action is not master.|
 |404|The repository is not registered.|
 |418|The repository is registered with a non-UER project.|
 |500|Internal server error.|
+|501|Not `push` or `workflow_dispatch` GitHub action.|
