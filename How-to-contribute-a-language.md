@@ -22,6 +22,8 @@ When you make the localization, you should keep the localized file in the same d
 
 For example, if the game directory is `C:\GameDirectory\Data\local.ini`, the localized file should be saved in `C:\WorkDirectory\Data\local.ini`.
 
+You can also create a GitHub repository, see [TransRepo™](TransRepo™).
+
 ## Major Translation
 
 **Major Translation** means contents in the `Data\local.ini`. This part is required for all languages.
@@ -42,7 +44,7 @@ Crowdin requires pay-to-use, we don't have money.
 
 ## Fonts Configuration
 
-`Data\fonts.ini` is the fonts configuration file.
+`Data\fonts.ini` is the fonts’ configuration file.
 
 If your localization uses the same font for different font files, then you can edit the configuration to let the game load the same font file for the different fonts.
 
@@ -71,9 +73,11 @@ Although this part of localization is also important, the localization can be pu
 
 ## Publish
 
-When you finish your localization, you should pack your work directory.
+_See also: [TransRepo™](TransRepo™)_
 
-The localizations of Ultimate Edition are all managed by [ZiYueCommentary](https://github.com/ZiYueCommentary), therefore you need to contact ZiYueCommentary to publish your localization. You can join [ZiYue Weblate Discord server](https://discord.gg/YHwu9SvvUw) or [Ultimate Edition Discord server](https://discord.gg/7H3GcGrbhH) to contact with ZiYueCommentary.
+~~When you finish your localization, you should pack your work directory.~~
+
+~~The localizations of Ultimate Edition are all managed by [ZiYueCommentary](https://github.com/ZiYueCommentary), therefore you need to contact ZiYueCommentary to publish your localization. You can join [ZiYue Weblate Discord server](https://discord.gg/YHwu9SvvUw) or [Ultimate Edition Discord server](https://discord.gg/7H3GcGrbhH) to contact with ZiYueCommentary.~~
 
 Players need to download the localization that they need so this step may take a lot of time. If your localization removes all redundancy things, players will spend less time on this. You should ensure every image file size is below 1MB, and remove all unnecessary files.
 
@@ -96,7 +100,7 @@ This table will list files that localization should contain.
 | `Data\subtitles.jsonc` | File | Subtitles. It can be instead with `SFX`. | ❌ |
 | `Data\loading_screens.jsonc` | File | Loading screens. | ❌ |
 | `GFX` | Directory | Textures of the game. | ❌ |
-| `SFX` | Directory | Sounds. It can be instead with `Data\subtitles.json`. | ❌ |
+| `SFX` | Directory | Sounds. It can be instead with `Data\subtitles.jsonc`. | ❌ |
 
 ## Language List
 
