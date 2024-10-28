@@ -8,5 +8,5 @@
 * [TransRepo™](TransRepo%E2%84%A2)
 
 ### For developers
-* [Modding Tutorial](Modding-Tutorial)
-* [Model exporting](How-to-export-B3D-models-into-blender%3F)
+* [Coding Tutorial](Modding-Tutorial)
+* [Model Exporting](How-to-export-B3D-models-into-blender%3F)
