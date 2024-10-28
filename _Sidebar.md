@@ -9,3 +9,4 @@
 
 ### For developers
 * [Modding Tutorial](Modding-Tutorial)
+* [Model exporting](How-to-export-B3D-models-into-blender%3F)
