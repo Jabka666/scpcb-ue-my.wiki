@@ -2,7 +2,7 @@
 * [Comparison table of Room ID](Comparison-table-of-Room-ID)
 * [dgVoodoo Tutorial](dgVoodoo-Tutorial)
 * [Language List of Ultimate Edition](Language-List-of-Ultimate-Edition)
-* [Linux and Steam Deck compability](Linux-and-Steam-Deck-compatibility)
+* [Linux and Steam Deck compability](https://github.com/MrBonely/SCP-UER-Linux-SteamDeck-Setuo)
 
 ### For translators
 * [How to contribute a language](How-to-contribute-a-language)
@@ -10,4 +10,4 @@
 
 ### For developers
 * [Coding Tutorial](Modding-Tutorial)
-* [Model Exporting](How-to-export-B3D-models-into-blender%3F)
+* [Model Exporting](https://www.youtube.com/watch?v=DhMfVqMH4pU)
