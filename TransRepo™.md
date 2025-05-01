@@ -19,8 +19,6 @@ TransRepo will update localization files if the master branch is pushed. After y
 
 TransRepo will download `local.ini` and `achievements.jsonc` from ZiYue Weblate, and store it into the file at the same time.
 
-The file server is configured with Cloudflare CDN. Therefore, the server has a two-hour cache and your changes may not be available immediately.
-
 ## Update compatible version
 
 TransRepo won't update localization's compatible version, since it can't determine whether localization is fully working.
