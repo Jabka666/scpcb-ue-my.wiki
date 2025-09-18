@@ -6,7 +6,7 @@ Description of the functions, variables, and codes you can find here: http://chi
 
 1. First, download the _Blitz3D TSS_ itself.
    
-   Download link: https://github.com/ZiYueCommentary/Blitz3D/releases/tag/v1.132
+   Download link: https://github.com/ZiYueCommentary/Blitz3D/releases
 
 2. Run the installer, or extract the zip file in any folder.
 
