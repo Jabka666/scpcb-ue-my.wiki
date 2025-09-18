@@ -61,13 +61,15 @@ Note: This lesson doesn't explain how to use the mapping applications!
     1. **[3D World Studio](https://3d-world-studio.software.informer.com/5.6/)** - can be used only on Windows 7 and lower.
     2. **[CBRE-EX](https://github.com/AnalogFeelings/cbre-ex)** - program designed specifically for SCP - Containment Breach.
 
-2. Put `Entities` folder from repo into your CBRE-EX folder.
+2. Put `Entities` folder from [this repository](https://github.com/Jabka666/scpcb-ue-rooms) into your CBRE-EX folder.
 
-3. Create the room and export it as `.rmesh` file into the `GFX\map\` folder. The lightmap files will be created automatically.
+3. Select `Props` and `Textures` folder in settings.
 
-4. Go to `Data` folder, find and open the `rooms.ini` file.
+4. Create the room and export it as `.rmesh` file into the `GFX\map\` folder. The lightmap files will be created automatically.
 
-5. Let's look at the following example:
+5. Go to `Data` folder, find and open the `rooms.ini` file.
+
+6. Let's look at the following example:
 
    ```ini
    [cont2_409]
@@ -120,9 +122,9 @@ Note: This lesson doesn't explain how to use the mapping applications!
 
    **[room ambience]** parameter is used for adding an ambience sound for the room.
 
-6. For spawning assets inside the room, go to the `Source Code` folder and find the `Rooms_Core.bb` file. This file contains all the necessary functions and variables for the map.
+7. For spawning assets inside the room, go to the `Source Code` folder and find the `Rooms_Core.bb` file. This file contains all the necessary functions and variables for the map.
 
-7. Find the `FillRoom()` function. This function spawns assets inside the room. Example for adding assets:
+8. Find the `FillRoom()` function. This function spawns assets inside the room. Example for adding assets:
    
    ```blitzbasic
    Case r_cont2_860_1
@@ -159,7 +161,7 @@ Note: This lesson doesn't explain how to use the mapping applications!
    	;[End Block]
    ```
 
-8. If the room has `Commonness = 0`, then you should find the `CreateMap()` function. Find these lines and make something similar respecting the shape of the room and position. Don't use the same positions.
+9. If the room has `Commonness = 0`, then you should find the `CreateMap()` function. Find these lines and make something similar respecting the shape of the room and position. Don't use the same positions.
 
    ```blitzbasic
    ; ~ [LIGHT CONTAINMENT ZONE]
