@@ -4,7 +4,7 @@ Description of the functions, variables, and codes you can find here: http://chi
 
 ## Download the Blitz3D TSS
 
-1. First, download the _Blitz3D TSS_ itself.
+1. First, download the _Blitz3D TSS_ itself (see the required version in the repository).
    
    Download link: https://github.com/ZiYueCommentary/Blitz3D/releases
 
@@ -61,11 +61,13 @@ Note: This lesson doesn't explain how to use the mapping applications!
     1. **[3D World Studio](https://3d-world-studio.software.informer.com/5.6/)** - can be used only on Windows 7 and lower.
     2. **[CBRE-EX](https://github.com/AnalogFeelings/cbre-ex)** - program designed specifically for SCP - Containment Breach.
 
-2. Create the room and export it as `.rmesh` file into the `GFX\map\` folder. The lightmap files will be created automatically.
+2. Put `Entities` folder from repo into your CBRE-EX folder.
 
-3. Go to `Data` folder, find and open the `rooms.ini` file.
+3. Create the room and export it as `.rmesh` file into the `GFX\map\` folder. The lightmap files will be created automatically.
 
-4. Let's look at the following example:
+4. Go to `Data` folder, find and open the `rooms.ini` file.
+
+5. Let's look at the following example:
 
    ```ini
    [cont2_409]
@@ -88,7 +90,10 @@ Note: This lesson doesn't explain how to use the mapping applications!
       4. **3** - the room has three doors leading to the room.
       5. **4** - the room has four doors leading to the room.
    5. **Commonness** - room spawns chance. `0` is a minimum value, and it is used for spawning the room only one time. `100` is a maximum value.
-   6. **DisabledDecals** - disable the random decals inside the room.
+   6. **DisabledDecals** - disable the random decals inside the room and prevent SCP-106 from spawning in the room.
+      1. **1** - the appearance timer increase.
+      2. **2** - the appearance timer stops on 1200.0 (17.1 sec).
+      3. **3** - the appearance timer does not increase.
    7. **Large** - marks the room as a large room. Used for map generation algorithm.
    8. **Zone1** - a zone where the rooms can be spawned. The game has three zones:
       1. **1** - the room will be spawned inside the Light Containment Zone.
@@ -115,9 +120,9 @@ Note: This lesson doesn't explain how to use the mapping applications!
 
    **[room ambience]** parameter is used for adding an ambience sound for the room.
 
-5. For spawning assets inside the room, go to the `Source Code` folder and find the `Rooms_Core.bb` file. This file contains all the necessary functions and variables for the map.
+6. For spawning assets inside the room, go to the `Source Code` folder and find the `Rooms_Core.bb` file. This file contains all the necessary functions and variables for the map.
 
-6. Find the `FillRoom()` function. This function spawns assets inside the room. Example for adding assets:
+7. Find the `FillRoom()` function. This function spawns assets inside the room. Example for adding assets:
    
    ```blitzbasic
    Case r_cont2_860_1
@@ -154,7 +159,7 @@ Note: This lesson doesn't explain how to use the mapping applications!
    	;[End Block]
    ```
 
-7. If the room has `Commonness = 0`, then you should find the `CreateMap()` function. Find these lines and make something similar respecting the shape of the room and position. Don't use the same positions.
+8. If the room has `Commonness = 0`, then you should find the `CreateMap()` function. Find these lines and make something similar respecting the shape of the room and position. Don't use the same positions.
 
    ```blitzbasic
    ; ~ [LIGHT CONTAINMENT ZONE]
