@@ -166,39 +166,103 @@ Note: This lesson doesn't explain how to use the mapping applications!
 9. If the room has `Commonness = 0`, then you should find the `CreateMap()` function. Find these lines and make something similar respecting the shape of the room and position. Don't use the same positions.
 
    ```blitzbasic
-   ; ~ [LIGHT CONTAINMENT ZONE]
-   
-   Local MinPos% = 1, MaxPos% = Room1Amount[0] - 1
-   
-   MapRoom(ROOM1, 0) = "cont1_173"
-   
-   SetRoom("cont1_372", ROOM1, Floor(0.1 * Float(Room1Amount[0])), MinPos, MaxPos)
-   SetRoom("cont1_005", ROOM1, Floor(0.3 * Float(Room1Amount[0])), MinPos, MaxPos)
-   SetRoom("cont1_914", ROOM1, Floor(0.35 * Float(Room1Amount[0])), MinPos, MaxPos)
-   SetRoom("cont1_205", ROOM1, Floor(0.5 * Float(Room1Amount[0])), MinPos, MaxPos)
-   SetRoom("room1_archive", ROOM1, Floor(0.6 * Float(Room1Amount[0])), MinPos, MaxPos)
-   
-   MapRoom(ROOM2C, 0) = "room2c_gw_lcz"
-   
-   MinPos = 1
-   MaxPos = Room2Amount[0] - 1
-   
-   MapRoom(ROOM2, 0) = "room2_closets" 
-   
-   SetRoom("room2_test_lcz", ROOM2, Floor(0.1 * Float(Room2Amount[0])), MinPos, MaxPos)
-   SetRoom("cont2_427_714_860_1025", ROOM2, Floor(0.2 * Float(Room2Amount[0])), MinPos, MaxPos)
-   SetRoom("room2_storage", ROOM2, Floor(0.3 * Float(Room2Amount[0])), MinPos, MaxPos)
-   SetRoom("room2_gw_2", ROOM2, Floor(0.4 * Float(Room2Amount[0])), MinPos, MaxPos)
-   SetRoom("room2_sl", ROOM2, Floor(0.5 * Float(Room2Amount[0])), MinPos, MaxPos)
-   SetRoom("cont2_012", ROOM2, Floor(0.55 * Float(Room2Amount[0])), MinPos, MaxPos)
-   SetRoom("cont2_500_1499", ROOM2, Floor(0.6 * Float(Room2Amount[0])), MinPos, MaxPos)
-   SetRoom("cont2_1123", ROOM2, Floor(0.75 * Float(Room2Amount[0])), MinPos, MaxPos)
-   SetRoom("room2_js", ROOM2, Floor(0.85 * Float(Room2Amount[0])), MinPos, MaxPos)
-   SetRoom("room2_elevator", ROOM2, Floor(0.9 * Float(Room2Amount[0])), MinPos, MaxPos)
-   
-   MapRoom(ROOM2C, Floor(0.5 * Float(Room2CAmount[0]))) = "cont2c_066_1162_arc"
-   
-   MapRoom(ROOM3, Floor(Rnd(0.2, 0.8) * Float(Room3Amount[0]))) = "room3_storage"
-   
-   MapRoom(ROOM4, Floor(0.3 * Float(Room4Amount[0]))) = "room4_ic"
+        ; ~ [LIGHT CONTAINMENT ZONE]
+	;[Block]
+	SetRoom(0, ROOM1, "cont1_173", 0.0)
+	SetRoom(0, ROOM1, "cont1_005", 0.15)
+	SetRoom(0, ROOM1, "room1_storage", 0.35)
+	SetRoom(0, ROOM1, "cont1_914", 0.5)
+	SetRoom(0, ROOM1, "cont1_205", 0.65)
+	
+	SetRoom(0, ROOM2, "room2_closets", 0.0)
+	SetRoom(0, ROOM2, "room2_test_lcz", 0.1)
+	SetRoom(0, ROOM2, "cont2_427_714_860_1025", 0.2)
+	SetRoom(0, ROOM2, "room2_storage", 0.3)
+	SetRoom(0, ROOM2, "room2_gw_2", 0.4)
+	SetRoom(0, ROOM2, "cont2_012", 0.5)
+	SetRoom(0, ROOM2, "room2_sl", 0.55)
+	SetRoom(0, ROOM2, "cont2_500_1499", 0.6)
+	SetRoom(0, ROOM2, "room2_closets_2", 0.675)
+	SetRoom(0, ROOM2, "cont2_1123", 0.75)
+	SetRoom(0, ROOM2, "room2_js", 0.85)
+	SetRoom(0, ROOM2, "room2_elevator", 0.9)
+	
+	SetRoom(0, ROOM2C, "cont2c_066_1162_arc", 0.0)
+	SetRoom(0, ROOM2C, "room2c_gw_lcz", 0.5)
+	
+	Select Rand(3)
+		Case 1
+			;[Block]
+			SetRoom(0, ROOM3, "room3_storage", 0.2)
+			SetRoom(0, ROOM3, "cont3_513", 0.5)
+			SetRoom(0, ROOM3, "cont3_372", 0.8)
+			;[End Block]
+		Case 2
+			;[Block]
+			SetRoom(0, ROOM3, "cont3_372", 0.2)
+			SetRoom(0, ROOM3, "cont3_513", 0.5)
+			SetRoom(0, ROOM3, "room3_storage", 0.8)
+			;[End Block]
+		Case 3
+			;[Block]
+			SetRoom(0, ROOM3, "cont3_372", 0.2)
+			SetRoom(0, ROOM3, "room3_storage", 0.5)
+			SetRoom(0, ROOM3, "cont3_513", 0.8)
+			;[End Block]
+	End Select
+	
+	SetRoom(0, ROOM4, "room4_ic", 0.3)
+	;[End Block]
+	
+	; ~ [HEAVY CONTAINMENT ZONE]
+	;[Block]
+	SetRoom(1, ROOM1, "cont1_079", 0.15)
+	SetRoom(1, ROOM1, "cont1_106", 0.3)
+	SetRoom(1, ROOM1, "cont1_035", 0.45)
+	SetRoom(1, ROOM1, "cont1_895", 0.7)
+	
+	SetRoom(1, ROOM2, "room2_nuke", 0.1)
+	SetRoom(1, ROOM2, "cont2_409", 0.15)
+	SetRoom(1, ROOM2, "room2_mt", 0.25)
+	SetRoom(1, ROOM2, "cont2_008", 0.35)
+	SetRoom(1, ROOM2, "room2_tesla_2_hcz", 0.45)
+	SetRoom(1, ROOM2, "room2_shaft", 0.5)
+	SetRoom(1, ROOM2, "cont2_049", 0.6)
+	SetRoom(1, ROOM2, "room2_test_hcz", 0.7)
+	SetRoom(1, ROOM2, "room2_servers_hcz", 0.9)
+	
+	SetRoom(1, ROOM2C, "cont2c_096", 0.5)
+	
+	SetRoom(1, ROOM3, "cont3_009", 0.2)
+	SetRoom(1, ROOM3, "cont3_966", 0.8)
+	
+	SetRoom(1, ROOM4, "room4_gw", 0.3)
+	;[End Block]
+	
+	; ~ [ENTRANCE ZONE]
+	;[Block]
+	SetRoom(2, ROOM1, "gate_b_entrance", 1.0)
+	SetRoom(2, ROOM1, "gate_a_entrance", 1.0)
+	SetRoom(2, ROOM1, "room1_cmr", 1.0)
+	SetRoom(2, ROOM1, "room1_lifts", 0.0)
+	
+	SetRoom(2, ROOM2, "room2_scientists", 0.1)
+	SetRoom(2, ROOM2, "room2_cafeteria", 0.2)
+	SetRoom(2, ROOM2, "room2_6_ez", 0.25)
+	SetRoom(2, ROOM2, "room2_office_3", 0.3)
+	SetRoom(2, ROOM2, "room2_servers_ez", 0.4)
+	SetRoom(2, ROOM2, "room2_office", 0.5)
+	SetRoom(2, ROOM2, "room2_office_2", 0.55)
+	SetRoom(2, ROOM2, "cont2_860_1", 0.6)
+	SetRoom(2, ROOM2, "room2_medibay", 0.7)
+	SetRoom(2, ROOM2, "room2_scientists_2", 0.8)
+	SetRoom(2, ROOM2, "room2_ic", 0.9)
+	
+	SetRoom(2, ROOM2C, "room2c_ec", 0.0)
+	SetRoom(2, ROOM2C, "room2c_2_ez", 0.0)
+	
+	SetRoom(2, ROOM3, "room3_2_ez", 0.3)
+	SetRoom(2, ROOM3, "room3_office", 0.5)
+	SetRoom(2, ROOM3, "room3_3_ez", 0.7)
+	;[End Block]
    ```
