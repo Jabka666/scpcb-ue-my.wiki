@@ -14,7 +14,7 @@ Description of the functions, variables, and codes you can find here: http://chi
 
 3. When the Blitz3D TSS was installed, go to the folder where you installed it.
 
-4. After, copy all `.decls` from `Source Code` folder and all `.dlls`` from the game directory to `userlibs` folder in your Blitz3D TSS folder.
+4. After, copy all `.decls` from `Source Code` folder and all `.dlls` from the game directory to `userlibs` folder in your Blitz3D TSS folder.
 
 ## Compile the source code
 
