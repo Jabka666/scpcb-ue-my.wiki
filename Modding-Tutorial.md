@@ -8,6 +8,8 @@ Description of the functions, variables, and codes you can find here: http://chi
    
    Download link: https://github.com/ZiYueCommentary/Blitz3D/releases
 
+   *Note: If there is no ``Blitz3D.exe`` in the folder, download any version other version with this file and just replace `bin` folder with the newest one.
+
 2. Run the installer, or extract the zip file in any folder.
 
 3. When the Blitz3D TSS was installed, go to the folder where you installed it.
