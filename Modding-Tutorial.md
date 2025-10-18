@@ -163,7 +163,7 @@ Note: This lesson doesn't explain how to use the mapping applications!
    	;[End Block]
    ```
 
-9. If the room has `Commonness = 0`, then you should find the `CreateMap()` function. Find these lines and make something similar respecting the shape of the room and position. Don't use the same positions.
+9. If the room has `Commonness = 0`, then you should find the `CreateMap()` function. Find these lines and make something similar respecting the zone,  shape of the room and position. Don't use the same positions.
 
    ```blitzbasic
         ; ~ [LIGHT CONTAINMENT ZONE]
