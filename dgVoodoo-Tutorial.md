@@ -1,5 +1,6 @@
 > [!NOTE]
 > See also: [[SCP:CB] How FIX the Full Screen? [ENG]](https://steamcommunity.com/sharedfiles/filedetails/?id=2872215281)
+> No longer recommended on v2.0 and beyond.
 
 dgVoodoo2 is a set of old graphics API implementations for Windows 7 and later versions.
 
