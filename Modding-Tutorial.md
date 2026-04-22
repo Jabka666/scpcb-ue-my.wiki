@@ -1,6 +1,6 @@
 Note: These tutorials are made only for the Ultimate Edition mod and only explain how to add a stuff! These tutorials don't explain programming on the Blitz3D.
 
-Description of the functions, variables, and codes you can find here: http://chipmunkplayer.free.fr/help/command_list_2d_cat_2.htm
+Description of the functions, variables, and codes you can find here: https://kippykip.com/b3ddocs/commands/index.htm
 
 ## Download the Blitz3D TSS
 
