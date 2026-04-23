@@ -2,23 +2,23 @@ Note: These tutorials are made only for the Ultimate Edition mod and only explai
 
 Description of the functions, variables, and codes you can find here: https://kippykip.com/b3ddocs/commands/index.htm
 
-## Download the Blitz3D TSS
+## Download BlitzPRO
 
-1. First, download the _Blitz3D TSS_ itself (see the required version in the repository).
+1. First, download the _BlitzPRO_ itself (see the required version in the repository).
    
    Download link: Not available
 
-   *Note: If there is no ``Blitz3D.exe`` in the folder, download any other version with this file and just replace `bin` folder with the newest one.*
+   *Note: If there is no ``BlitzPRO.exe`` in the folder, download any other version with this file and just replace `bin` folder with the newest one.*
 
 2. Run the installer, or extract the zip file in any folder.
 
-3. When the Blitz3D TSS was installed, go to the folder where you installed it.
+3. Once the BlitzPRO is installed, go to the folder where you installed it.
 
-4. After, copy all `.decls` from `Source Code` folder and all `.dlls` from the game directory to `userlibs` folder in your Blitz3D TSS folder.
+4. After, copy all `.decls` inside the `Source Code` folder from the game directory to `userlibs` folder in your BlitzPRO folder.
 
 ## Compile the source code
 
-1. Run the `Blitz3D TSS.exe`.
+1. Run the `BlitzPRO.exe`.
 
 2. Find the **Program** tab:
 
@@ -32,13 +32,13 @@ Description of the functions, variables, and codes you can find here: https://ki
     1. **Debug Enabled?** - Turns on the debug panel. The debug panel is used to find any errors while the program is running.
     1. **Not Address Large Aware?** - Allows the program to use 4GB instead of 2GB RAM. This should be useful for 64-bit OS. **Note that this config does not work fine, please instead with [4GB Patch](https://ntcore.com/?page_id=371).**
 
-3. Download the Ultimate Edition mod assets in Github. `UET_DEV` is the latest dev branch.
+3. Download the Ultimate Edition mod assets in Github. `UET_DEV` is the latest branch.
 
 4. Unzip to any folder.
 
-5. Open the `Game.bb` file. This file is the main file for compiling the game. **You should compile only this file!**
+5. Open the `Game.bb` file. This file is the main file for compiling the game. **You should compile only this file! Close other tabs within the program**
 
-   The Blitz3D TSS opens `.bb` files only, and `.bb` file is a file containing a source code. 
+   The BlitzPRO opens `.bb` files only, and `.bb` file is a file containing BlitzBasic source code. 
 
 6. Try to compile and run the program.
 
@@ -58,16 +58,13 @@ Description of the functions, variables, and codes you can find here: https://ki
 
 Note: This lesson doesn't explain how to use the mapping applications!
 
-1. Download the mapping applications.
-
-    1. **[3D World Studio](https://3d-world-studio.software.informer.com/5.6/)** - can be used only on Windows 7 and lower.
-    2. **[CBRE-EX](https://github.com/AnalogFeelings/cbre-ex)** - program designed specifically for SCP - Containment Breach.
+1. Download the mapping application. **[CBRE-EX](https://github.com/AnalogFeelings/cbre-ex)** - program designed specifically for SCP - Containment Breach.
 
 2. Put `Entities` folder from [this repository](https://github.com/Jabka666/scpcb-ue-rooms) into your CBRE-EX folder.
 
 3. Select `Props` and `Textures` folder in settings.
 
-4. Create the room and export it as `.rmesh` file into the `GFX\map\` folder. The lightmap files will be created automatically.
+4. Create the room and export it as `.rmesh` file into the `GFX\map\` folder.
 
 5. Go to `Data` folder, find and open the `rooms.ini` file.
 
@@ -94,12 +91,11 @@ Note: This lesson doesn't explain how to use the mapping applications!
       4. **3** - the room has three doors leading to the room.
       5. **4** - the room has four doors leading to the room.
    5. **Commonness** - room spawns chance. `0` is a minimum value, and it is used for spawning the room only one time. `100` is a maximum value.
-   6. **DisabledDecals** - disable the random decals inside the room and prevent SCP-106 from spawning in the room.
+   6. **DisabledDecals** - disable the random decals inside the room and prevent SCP-106 from spawning in the room. Different values adjust SCP-106's spawnrate.
       1. **1** - the appearance timer increase.
       2. **2** - the appearance timer stops on 1200.0 (17.1 sec).
       3. **3** - the appearance timer does not increase.
-   7. **Large** - marks the room as a large room. Used for map generation algorithm.
-   8. **Zone1** - a zone where the rooms can be spawned. The game has three zones:
+   7. **Zone1** - a zone where the rooms can be spawned. The game has three zones:
       1. **1** - the room will be spawned inside the Light Containment Zone.
       2. **2** - the room will be spawned inside the Heavy containment Zone.
       3. **3** - the room will be spawned inside the Entrance Zone.
