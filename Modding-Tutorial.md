@@ -4,21 +4,21 @@ Description of the functions, variables, and codes you can find here: https://ki
 
 ## Download BlitzPRO
 
-1. First, download the _BlitzPRO_ itself (see the required version in the repository).
+1. First, download the _BlitzX3D_ itself (see the required version in the repository).
    
    Download link: Not available
 
-   *Note: If there is no ``BlitzPRO.exe`` in the folder, download any other version with this file and just replace `bin` folder with the newest one.*
+   *Note: If there is no ``BlitzX3D.exe`` in the folder, download any other version with this file and just replace `bin` folder with the newest one.*
 
 2. Run the installer, or extract the zip file in any folder.
 
-3. Once the BlitzPRO is installed, go to the folder where you installed it.
+3. Once the BlitzX3D is installed, go to the folder where you installed it.
 
-4. After, copy all `.decls` inside the `Source Code` folder from the game directory to `userlibs` folder in your BlitzPRO folder.
+4. After, copy all `.decls` inside the `Source Code` folder from the game directory to `userlibs` folder in your BlitzX3D folder.
 
 ## Compile the source code
 
-1. Run the `BlitzPRO.exe`.
+1. Run the `BlitzX3D.exe`.
 
 2. Find the **Program** tab:
 
@@ -38,7 +38,7 @@ Description of the functions, variables, and codes you can find here: https://ki
 
 5. Open the `Game.bb` file. This file is the main file for compiling the game. **You should compile only this file! Close other tabs within the program**
 
-   The BlitzPRO opens `.bb` files only, and `.bb` file is a file containing BlitzBasic source code. 
+   The BlitzX3D opens `.bb` files only, and `.bb` file is a file containing BlitzBasic source code. 
 
 6. Try to compile and run the program.
 
