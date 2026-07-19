@@ -2,11 +2,11 @@ Note: These tutorials are made only for the Ultimate Edition mod and only explai
 
 Description of the functions, variables, and codes you can find here: https://kippykip.com/b3ddocs/commands/index.htm
 
-## Download BlitzPRO
+## Download BlitzX3D
 
 1. First, download the _BlitzX3D_ itself (see the required version in the repository).
    
-   Download link: Not available
+   Download link: https://github.com/krimbopple/BlitzX3D/releases
 
    *Note: If there is no ``BlitzX3D.exe`` in the folder, download any other version with this file and just replace `bin` folder with the newest one.*
 
