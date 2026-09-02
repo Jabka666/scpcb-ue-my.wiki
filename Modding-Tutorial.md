@@ -8,8 +8,6 @@ Description of the functions, variables, and codes you can find here: https://ki
    
    Download link: https://github.com/krimbopple/BlitzX3D/releases
 
-   *Note: If there is no ``BlitzX3D.exe`` in the folder, download any other version with this file and just replace `bin` folder with the newest one.*
-
 2. Run the installer, or extract the zip file in any folder.
 
 3. Once the BlitzX3D is installed, go to the folder where you installed it.
