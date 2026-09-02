@@ -73,8 +73,7 @@ Note: This lesson doesn't explain how to use the mapping applications!
    Mesh Path = cont2_409.rmesh
    Shape = 2
    Commonness = 0
-   DisableDecals = 1
-   Large = 1
+   DisableDecals = 3
    Zone1 = 2
    ```
 
@@ -89,8 +88,9 @@ Note: This lesson doesn't explain how to use the mapping applications!
       5. **4** - the room has four doors leading to the room.
    5. **Commonness** - room spawns chance. `0` is a minimum value, and it is used for spawning the room only one time. `100` is a maximum value.
    6. **DisabledDecals** - disable the random decals inside the room and prevent SCP-106 from spawning in the room. Different values adjust SCP-106's spawnrate.
-      1. **1** - the appearance timer increase.
-      2. **2** - the appearance timer stops on 1200.0 (17.1 sec).
+      1. **0** - the appearance timer increase.
+      1. **1** - the appearance timer increase at half the rate.
+      2. **2** - the appearance timer stops on 1400.0 (20.0 sec).
       3. **3** - the appearance timer does not increase.
    7. **Zone1** - a zone where the rooms can be spawned. The game has three zones:
       1. **1** - the room will be spawned inside the Light Containment Zone.
@@ -101,23 +101,8 @@ Note: This lesson doesn't explain how to use the mapping applications!
    9. **DisableOverlapCheck** - turns off the overlap checking. Used for map generation algorithm.
    
    ----
-   ```ini
-   [room ambience]
-   Ambience0 = SFX\Ambient\Room ambience\rumble.ogg
-   Ambience1 = SFX\Ambient\Room ambience\lowdrone.ogg
-   Ambience2 = SFX\Ambient\Room ambience\pulsing.ogg
-   Ambience3 = SFX\Ambient\Room ambience\ventilation.ogg
-   Ambience4 = SFX\Ambient\Room ambience\drip.ogg
-   Ambience5 = SFX\Alarm\Alarm1.ogg
-   Ambience6 = SFX\Ambient\Room ambience\895.ogg
-   Ambience7 = SFX\Ambient\Room ambience\fuelpump.ogg
-   Ambience8 = SFX\Ambient\Room ambience\Fan.ogg
-   Ambience9 = SFX\Ambient\Room ambience\servers1.ogg
-   ```
 
-   **[room ambience]** parameter is used for adding an ambience sound for the room.
-
-7. For spawning assets inside the room, go to the `Source Code` folder and find the `Rooms_Core.bb` file. This file contains all the necessary functions and variables for the map.
+7. For spawning assets inside the room, go to the `Source Code` folder and find the `Map_Rooms_Core.bb` file. This file contains all the necessary functions and variables for the map.
 
 8. Find the `FillRoom()` function. This function spawns assets inside the room. Example for adding assets:
    
@@ -125,18 +110,17 @@ Note: This lesson doesn't explain how to use the mapping applications!
    Case r_cont2_860_1
    	;[Block]
    	; ~ Doors to observation room
-   	d.Doors = CreateDoor(r, r\x + 928.0 * RoomScale, r\y, r\z + 640.0 * RoomScale, 0.0, False, DEFAULT_DOOR, KEY_MISC, Str(Rand(1000, 9999)))
+   	CreateDoor(r, r\x + 744.0 * RoomScale, r\y, r\z + 640.0 * RoomScale, 0.0, False, DEFAULT_DOOR, KEY_HAND_YELLOW)
    
-   	d.Doors = CreateDoor(r, r\x + 928.0 * RoomScale, r\y, r\z - 640.0 * RoomScale, 0.0, True, DEFAULT_DOOR, KEY_MISC, Str(Rand(1000, 9999)))
-   	d\MTFClose = False
+   	CreateDoor(r, r\x + 744.0 * RoomScale, r\y, r\z - 640.0 * RoomScale, 0.0, False, DEFAULT_DOOR, KEY_HAND_YELLOW)
    
    	; ~ Doors to SCP-860-1's door itself
-   	d.Doors = CreateDoor(r, r\x + 416.0 * RoomScale, r\y, r\z - 640.0 * RoomScale, 0.0, False, DEFAULT_DOOR, KEY_CARD_3)
+   	CreateDoor(r, r\x + 232.0 * RoomScale, r\y, r\z - 640.0 * RoomScale, 0.0, False, DEFAULT_DOOR, KEY_CARD_4)
    
-   	d.Doors = CreateDoor(r, r\x + 416.0 * RoomScale, r\y, r\z + 640.0 * RoomScale, 0.0, False, DEFAULT_DOOR, KEY_CARD_3)
+   	CreateDoor(r, r\x + 232.0 * RoomScale, r\y, r\z + 640.0 * RoomScale, 0.0, False, DEFAULT_DOOR, KEY_CARD_4)
    
    	; ~ SCP-860-1's door
-   	d.Doors = CreateDoor(r, r\x + 184.0 * RoomScale, r\y, r\z, 0.0, False, WOODEN_DOOR, KEY_860)
+   	d.Doors = CreateDoor(r, r\x, r\y, r\z, 0.0, False, WOODEN_DOOR, KEY_860)
    	d\Locked = 1 : d\DisableWaypoint = True
    	r\RoomDoors.Doors[0] = d
    
@@ -148,7 +132,7 @@ Note: This lesson doesn't explain how to use the mapping applications!
    		PlaceForest(fr, r\x, r\y + 30.0, r\z, r)
    	EndIf
    
-   	it.Items = CreateItem("Document SCP-860-1", "paper", r\x + 1158.0 * RoomScale, r\y + 250.0 * RoomScale, r\z - 17.0 * RoomScale)
+   	it.Items = CreateItem("Document SCP-860-1", it_paper, r\x + 974.0 * RoomScale, r\y + 250.0 * RoomScale, r\z - 17.0 * RoomScale)
    	RotateEntity(it\Collider, 0.0, r\Angle, 0.0)
    	EntityParent(it\Collider, r\OBJ)
    
