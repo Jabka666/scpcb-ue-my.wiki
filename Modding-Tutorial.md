@@ -23,18 +23,17 @@ Description of the functions, variables, and codes you can find here: https://ki
     ![image](https://github.com/Jabka666/scpcb-ue-my/assets/63241389/34fb60ee-87a9-499c-afc4-bdee85cad6d2)
 
     1. **Run program** - Compiles the code and runs the program.
-    1. **Run program again** - Compiles the code and runs the latest program.
-    1. **Check for errors** - Check the code for errors.
+    1. **Publish** - Check the code for errors.
     1. **Create Executable** - Creates an exe file for running the program.
-    1. **Program Command Line** - Specify a program-readable startup parameter.
-    1. **Debug Enabled?** - Turns on the debug panel. The debug panel is used to find any errors while the program is running.
-    1. **Not Address Large Aware?** - Allows the program to use 4GB instead of 2GB RAM. This should be useful for 64-bit OS. **Note that this config does not work fine, please instead with [4GB Patch](https://ntcore.com/?page_id=371).**
+    1. **Command Line...** - Specify a program-readable startup parameter.
+    1. **Debug** - Turns on the debug panel. The debug panel is used to find any errors while the program is running.
+    1. **Not LAA(Large Address Aware)** - Allows the program to use 4GB instead of 2GB RAM. This should be useful for 64-bit OS.
 
-3. Download the Ultimate Edition mod assets in Github. `UET_DEV` is the latest branch.
+3. Download the Ultimate Edition Reborn mod assets in Github. `1.5.x` is the latest branch.
 
 4. Unzip to any folder.
 
-5. Open the `Game.bb` file. This file is the main file for compiling the game. **You should compile only this file! Close other tabs within the program**
+5. Open the `Game.bb` file. This file is the main file for compiling the game.
 
    The BlitzX3D opens `.bb` files only, and `.bb` file is a file containing BlitzBasic source code. 
 
@@ -42,7 +41,7 @@ Description of the functions, variables, and codes you can find here: https://ki
 
 ## Use the debug mode
 
-1. Find the "**Program**" tab. Check if the "**Debug Enabled?**" is turned on.
+1. Find the "**Program**" tab. Check if the "**Debug**" is turned on.
 
 2. Compile and run the program. You should see the debug window.
 
