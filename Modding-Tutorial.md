@@ -1,4 +1,4 @@
-Note: These tutorials are made only for the Ultimate Edition mod and only explain how to add a stuff! These tutorials don't explain programming on the Blitz3D.
+Note: These tutorials are made only for the Ultimate Edition mod and only explain how to add a stuff! These tutorials don't explain programming on the Blitz3D Engine.
 
 Description of the functions, variables, and codes you can find here: https://kippykip.com/b3ddocs/commands/index.htm
 
