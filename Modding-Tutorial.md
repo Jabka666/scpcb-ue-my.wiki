@@ -22,12 +22,14 @@ Description of the functions, variables, and codes you can find here: https://ki
 
     ![image](https://github.com/Jabka666/scpcb-ue-my/assets/63241389/34fb60ee-87a9-499c-afc4-bdee85cad6d2)
 
-    1. **Run program** - Compiles the code and runs the program.
-    1. **Publish** - Check the code for errors.
-    1. **Create Executable** - Creates an exe file for running the program.
+    1. **Run** - Compiles the code and runs the program.
+    1. **Compile** - Check the code for errors.
+    1. **Publish...** - Creates an exe file for running the program.
     1. **Command Line...** - Specify a program-readable startup parameter.
     1. **Debug** - Turns on the debug panel. The debug panel is used to find any errors while the program is running.
-    1. **Not LAA(Large Address Aware)** - Allows the program to use 4GB instead of 2GB RAM. This should be useful for 64-bit OS.
+    1. **No LAA(Large Address Aware)** - Allows the program to use 4GB instead of 2GB RAM. This should be useful for 64-bit OS.
+    1. **No Auto Declaration** - Force code to establish a variable before being used.
+    1. **Experimental Syntax** - Enables new symbols and keywords.
 
 3. Download the Ultimate Edition Reborn mod assets in Github. `1.5.x` is the latest branch.
 
