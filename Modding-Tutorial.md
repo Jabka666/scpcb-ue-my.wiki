@@ -31,15 +31,17 @@ Description of the functions, variables, and codes you can find here: https://ki
     1. **No Auto Declaration** - Force code to establish a variable before being used.
     1. **Experimental Syntax** - Enables new symbols and keywords.
 
-3. Download the Ultimate Edition Reborn mod assets in Github. `1.5.x` is the latest branch.
+3. Download the Ultimate Edition Reborn mod assets in Github. `1.5.x` is the latest branch. Download Here: https://github.com/Jabka666/scpcb-ue-my/archive/refs/heads/1.5.x.zip
 
 4. Unzip to any folder.
 
-5. Open the `Game.bb` file. This file is the main file for compiling the game.
+5. Copy and paste the `Userlibs` files inside UER's `Source Code` folder into the BlitzX3D `Userlibs` folder.
+
+6. Open the `Game.bb` file. This file is the main file for compiling the game.
 
    The BlitzX3D opens `.bb` files only, and `.bb` file is a file containing BlitzBasic source code. 
 
-6. Try to compile and run the program.
+7. Try to compile and run the program.
 
 ## Use the debug mode
 
