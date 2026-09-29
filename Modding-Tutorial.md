@@ -20,7 +20,7 @@ Description of the functions, variables, and codes you can find here: https://ki
 
 2. Find the **Program** tab:
 
-    ![image](https://github.com/Jabka666/scpcb-ue-my/assets/63241389/34fb60ee-87a9-499c-afc4-bdee85cad6d2)
+    ![image](https://cdn.discordapp.com/attachments/1364459474772824066/1554305507454484600/ProgramTab.PNG?ex=6abc674e&is=6abb15ce&hm=0d34ec46db6db9d8fe9d252eae08f6249ec159328fd1336a570f8a2aea399266)
 
     1. **Run** - Compiles the code and runs the program.
     1. **Compile** - Check the code for errors.
@@ -45,13 +45,13 @@ Description of the functions, variables, and codes you can find here: https://ki
 
 1. Find the "**Program**" tab. Check if the "**Debug**" is turned on.
 
-2. Compile and run the program. You should see the debug window.
+2. Compile and run the program. You should fine the debug option under Programs tab.
 
-   ![image](https://github.com/Jabka666/scpcb-ue-my/assets/63241389/14d2dc89-0549-4d98-963b-eedc6ece316c)
+   ![image](https://cdn.discordapp.com/attachments/1364459474772824066/1554306459028820009/DebugTab.PNG?ex=6abc6831&is=6abb16b1&hm=2e530527b3a957899439a30bd8474730f927d1fd24d2ed12e121b4cafcb1120a)
 
-3. If you get an error, the debug window will show you a line where this error is located. It should be like this:
+3. If you get an error, the debug window in the debug log tab will show you a line where an error is located. It should be like this:
 
-   ![image](https://github.com/Jabka666/scpcb-ue-my/assets/63241389/88fabfb3-8fd8-4813-a238-d90d5878e650)
+   ![image](https://cdn.discordapp.com/attachments/1364459474772824066/1554314836672782387/DebugLog.PNG?ex=6abc6ffe&is=6abb1e7e&hm=878f5fa6c85b860fa0cbaacda7f0de98263627beabd983345917cd27b612c271)
 
 ## Add a new room
 
