@@ -20,7 +20,7 @@ Description of the functions, variables, and codes you can find here: https://ki
 
 2. Find the **Program** tab:
 
-    ![image](https://cdn.discordapp.com/attachments/1364459474772824066/1554305507454484600/ProgramTab.PNG?ex=6abc674e&is=6abb15ce&hm=0d34ec46db6db9d8fe9d252eae08f6249ec159328fd1336a570f8a2aea399266)
+    ![image](https://cdn.discordapp.com/attachments/1364459474772824066/1554305507454484600/ProgramTab.PNG?ex=6ac4504e&is=6ac2fece&hm=752b28544562a4b2c56eb4441be0ecd0e67f9faf04ce09f1090908b63f55ea78)
 
     1. **Run** - Compiles the code and runs the program.
     1. **Compile** - Check the code for errors.
@@ -49,11 +49,11 @@ Description of the functions, variables, and codes you can find here: https://ki
 
 2. Compile and run the program. You should fine the debug option under Programs tab.
 
-   ![image](https://cdn.discordapp.com/attachments/1364459474772824066/1554306459028820009/DebugTab.PNG?ex=6abc6831&is=6abb16b1&hm=2e530527b3a957899439a30bd8474730f927d1fd24d2ed12e121b4cafcb1120a)
+   ![image](https://cdn.discordapp.com/attachments/1364459474772824066/1554306459028820009/DebugTab.PNG?ex=6ac45131&is=6ac2ffb1&hm=cee5ccd9987a865ba3be70cf2e3506a7f84f57cf18872a1aae1f85c388496000)
 
 3. If you get an error, the debug window in the debug log tab will show you a line where an error is located. It should be like this:
 
-   ![image](https://cdn.discordapp.com/attachments/1364459474772824066/1554314836672782387/DebugLog.PNG?ex=6abc6ffe&is=6abb1e7e&hm=878f5fa6c85b860fa0cbaacda7f0de98263627beabd983345917cd27b612c271)
+   ![image](https://cdn.discordapp.com/attachments/1364459474772824066/1554314836672782387/DebugLog.PNG?ex=6ac458fe&is=6ac3077e&hm=99cbbc31f47dd352b837de2436bf406245498ddba19455e758b027909845ed6b)
 
 ## Add a new room
 
